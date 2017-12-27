@@ -72,6 +72,14 @@ Notice that all NodeJS v7 native libs are already added in this sample. Feel fre
 Maybe you want to execute the application in the browser (WITHOUT HOT RELOAD ACTUALLY...) ? You can do it with `npm run start:web`.  
 Note that you can't use Electron or NodeJS native libraries in this case. Please check `providers/electron.service.ts` to watch how conditional import of electron/Native libraries is done.
 
+## Activate DevTron
+
+Execute the following from the Console tab of your running Electron app's developer tools:
+```
+require('devtron').install();
+```
+You should then see a `Devtron` tab added.
+
 ## Execute E2E tests
 
 You can find end-to-end tests in /e2e folder.
